@@ -1,6 +1,6 @@
 # Exp 5 Apriori Algorithm
 
-***Date: 03/12/2026***
+## **Date: 03/12/2026**
 
 ## AIM:
 
