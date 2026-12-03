@@ -1,4 +1,4 @@
-<img width="1038" height="1785" alt="image" src="https://github.com/user-attachments/assets/f067313b-7125-4e0c-a571-68ab27e9d7f2" /># Exp 5 Apriori Algorithm
+# Exp 5 Apriori Algorithm
 
 **Date:**
 
@@ -78,7 +78,7 @@ for k in range(1, 5):
 
 ## OUTPUT:
 
-<img width="1023" height="1179" alt="image" src="https://github.com/user-attachments/assets/982563b9-8eb0-4a26-9c7b-d29b47def1bc" />
+<img width="1053" height="1617" alt="image" src="https://github.com/user-attachments/assets/e9522eee-0d85-4cac-a1ac-71bea615b228" />
 
 
 
